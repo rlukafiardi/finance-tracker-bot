@@ -24,6 +24,6 @@
   "homepage": "https://github.com/rlukafiardi/finance-tracker-bot#readme",
   "devDependencies": {
     "@google/clasp": "^3.4.1",
-    "puppeteer-core": "25.17.0"
+    "puppeteer-core": "25.18.1"
   }
 }
